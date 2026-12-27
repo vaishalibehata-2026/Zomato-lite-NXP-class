@@ -1,3 +1,2 @@
-export default function Home() {
-  return <main>Zomato Lite is alive.</main>;
-}
+import { redirect } from "next/navigation";
+export default function Home() { redirect("/restaurant/1"); }
